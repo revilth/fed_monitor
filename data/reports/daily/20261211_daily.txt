@@ -1,0 +1,173 @@
+FED MONITOR — DAILY UPDATE
+════════════════════════════════════════════════════════════════
+Date: December 11, 2026
+Reference FOMC: December 9, 2026  |  Cycle: HIKING (2nd hike of 2026)  |  FFR: 4.00–4.25%
+  (Dec 9 +25bp, 12–0 unanimous; Sep 16 +25bp; Oct 27–28 HOLD)
+════════════════════════════════════════════════════════════════
+
+⚠  ACTION ITEM — DEC 9 CANONICAL FOMC REPORT MISSING
+  The December 9, 2026 FOMC decision (SEP/projection meeting, +25bp to
+  4.00–4.25%, unanimous 12–0) has no canonical daily report or scored
+  statement in the system. The Dec 9 raw statement and press conference
+  transcript have NOT been fetched. The Dec 10 run (which should have
+  executed the FOMC FINALIZER PATH) appears to have been skipped or did
+  not push a report. Recovery steps:
+  (1) python3 main.py refetch  (may retrieve Dec 9 statement)
+  (2) Manually fetch: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+  (3) Manually fetch press conference: https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm
+  (4) Fetch SEP/dot plot from: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+  (5) Run the FOMC FINALIZER PATH and write 20261209_daily.txt
+  This is high-priority: the Dec 9 SEP (projections meeting) contains the
+  2027 rate path and dot distribution that set the cycle frame for all
+  post-FOMC speech scoring.
+
+════════════════════════════════════════════════════════════════
+SPEECHES TODAY — December 11, 2026
+  1. Lisa D. Cook  |  Governor  |  Just Voter
+     "Continuous Improvement in Financial Stability Analysis"
+     New York Association for Business Economics, New York, New York
+     TYPE: B (financial stability methodology), NO embedded economic outlook
+     STATUS: NOT SCORED — Type B with no outlook content; no monetary policy signal
+     SOURCE: https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm
+
+  2. Austan D. Goolsbee  |  Chicago Fed President  |  Non Voter
+     Moderated Q&A — 40th Annual Chicago Fed Economic Outlook Symposium
+     Moderator: Kai Ryssdal (Marketplace), Chicago, Illinois, 8:40am CT
+     TYPE: event stub only (expected Type A — Economic Outlook Q&A)
+     STATUS: NOT SCORED — transcript recovery (YouTube/Chicago Fed) required
+     SOURCE: https://www.chicagofed.org/publications/speeches/2026/dec-11-chicago-economic-outlook-symposium
+════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1.  LISA D. COOK  |  Governor  |  Just Voter
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TYPE B — FINANCIAL STABILITY METHODOLOGY (NOT SCORED)
+
+Venue: New York Association for Business Economics, New York, NY.
+In her role as Chair of the Board's Committee on Financial Stability, Cook
+outlined two enhancements to the Fed's financial stability analysis program:
+(1) greater public engagement — a new annual Financial Stability Conference
+announced for May 21, 2027; and (2) expanded scenario-based analysis as a
+complement to the existing vulnerabilities framework. The speech explains
+how scenario analysis differs from supervisory stress tests (broader shocks,
+second-round effects, no forecasting intent) and walks through two recent
+examples: a severe business-credit deterioration scenario (life insurer
+spillover) and a large asset-price decline scenario (discussed in the
+October FOMC minutes).
+
+MONETARY POLICY CONTENT: None. No growth, labor, or inflation sections.
+No forward guidance, rate path language, or cycle-stance language.
+
+FINANCIAL STABILITY CURRENT-STATE ASSESSMENT (one sentence only):
+  "While we are in a period of elevated volatility, the financial system
+  remains resilient." — This is a one-line current state read in the
+  introduction to contextualize the methodology discussion. It carries
+  no policy signal and is not scoreable as a monetary policy signal.
+
+CYCLE NOTE: Cook's last scored speech was Aug 5, 2026 (pre-FOMC baseline).
+Her Oct 27–28 and Dec 9 votes are not reflected in any scored post-FOMC
+communication. Her Nov 20 speech ("The U.S. Economy in Global Context"
+at the European Economics and Finance Society) is unscored backlog —
+it is a probable Type A and should be scored before her next post-FOMC
+outlook speech.
+
+ACTION ITEMS:
+  (1) Score 20261120_The_U_S__Economy_in_Global_Context.txt (Nov 20
+      backlog) when processing Cook's next Type A speech, to establish
+      a post-FOMC baseline for Cook.
+  (2) Cook is a Just Voter. Her first post-Dec-9 outlook speech will
+      require the Nov 20 speech as the pre-Dec FOMC baseline.
+
+ANALYST FLAG: NO (this speech). YES for backlog: Cook has no scored
+  post-Sep-16 speech. Her Nov 20 unscored speech likely contains
+  material economic outlook signals from the final pre-Dec-9-FOMC period.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2.  AUSTAN D. GOOLSBEE  |  Chicago Fed President  |  Non Voter
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TYPE: EVENT STUB ONLY — NOT SCORED (transcript recovery required)
+
+The raw file is an event announcement for a 40th Annual Economic Outlook
+Symposium moderated Q&A, 8:40am CT, livestreamed from the Chicago Fed
+page. No transcript was collected by the 5:30am scrape. The Chicago Fed
+page carries only the preview announcement.
+
+RECOVERY PATH:
+  (1) Check Chicago Fed speech page post-event:
+      https://www.chicagofed.org/publications/speeches/2026/dec-11-chicago-economic-outlook-symposium
+  (2) Search for the livestream recording on the Chicago Fed's YouTube
+      channel (Chicago Fed): search "Goolsbee Economic Outlook Symposium
+      December 2026" or "Goolsbee Kai Ryssdal December 2026."
+  (3) Search Marketplace/American Public Media YouTube for the Ryssdal
+      moderated Q&A.
+  python3 main.py youtube <url> once the recording is located.
+
+ANALYTICAL CONTEXT: This is Goolsbee's first confirmed public appearance
+since the blackout period began November 28. He is a Non Voter, but his
+last scored speech (Sep 21, 2026, OMFIF) ended HAWKISH LEAN — he endorsed
+the Sep 16 hike and said "the only way back is the hard way." As of
+November, he gave stub-only appearances at Yahoo Finance Invest (Nov 12)
+and Economic Club of Indiana (Nov 19), neither scored. His post-Dec-9
+read on the rate path and his reaction to the unanimous 12–0 hike are
+analytically significant, particularly given his hawkish turn post-Oct
+CPI. This is high-priority for transcript recovery.
+
+════════════════════════════════════════════════════════════════
+CYCLE CONTEXT NOTE — DECEMBER 9 FOMC
+════════════════════════════════════════════════════════════════
+The December 9, 2026 FOMC meeting (SEP/projection meeting) raised the FFR
+target range by 25bp to 4.00–4.25% on a unanimous 12–0 vote. This is
+the second hike of the 2026 hiking cycle (Sep 16 was the first). Key
+context from search:
+  • Statement language: "will help support a timely return of inflation
+    to the Committee's 2 percent goal"; "inflation remains elevated";
+    activity "expands at a strong pace."
+  • SEP (dot plot): Forward guidance pointed to additional rate hikes
+    in 2027. Early reporting suggests ~two more hikes in 2027 as the
+    median dot.
+  • Press conference: Chair Warsh conducted the press conference (not
+    his first — his first was June 17, 2026).
+SOURCE NOTE: The Dec 9 canonical report is missing from this system.
+All cycle context above is from web search and should be verified against
+the official statement and press conference transcript once fetched.
+Pre-blackout pre-FOMC lean from last scored speakers:
+  Logan (Nov 10): "at least two more" hikes — consistent with Dec 9 hike
+  Waller (Nov 10): 25bp floor, 50bp possible — 25bp was the outcome
+  Paulson (Nov 10): "some modest further tightening," "more work to do"
+  Williams (Nov 23): "still work to do"; expects inflation ~2% in 2028
+
+════════════════════════════════════════════════════════════════
+UPCOMING — TOMORROW: Sunday, December 13, 2026
+────────────────────────────────────────────────────────────────
+  (None confirmed) — no scheduled Fed appearances on Sunday Dec 13.
+
+  POST-FOMC WEEK AHEAD (Dec 14–18): The blackout ended Dec 10. Post-FOMC
+  speeches are expected to begin the week of December 14. Confirmed from
+  public calendars:
+    • Michelle W. Bowman  |  Governor  |  Just Voter
+      Pre-recorded opening remarks for Financial Stability Board event
+      Tuesday, December 15 (time TBC)
+    • Michelle W. Bowman  |  Governor  |  Just Voter
+      Speech at Ziegfeld Ballroom, New York City
+      Wednesday, December 16, 9:00am EST (topic TBC)
+    Topics TBC — first post-Dec-9 Bowman appearances. As a Just Voter
+    whose last post-FOMC speech framing was hawkish (Nov 10), her Dec 15–16
+    remarks on the Dec 9 decision and 2027 path are high-priority.
+    (unconfirmed: other speakers; check federalreserve.gov/newsevents/
+    2026-december.htm and regional bank pages for full Dec 14 week lineup)
+
+  NOTE: FOMC minutes for Dec 8–9 meeting are due Wednesday, December 30.
+════════════════════════════════════════════════════════════════
+SOURCES
+────────────────────────────────────────────────────────────────
+Speeches December 11, 2026:
+  Cook (Dec 11):     https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm
+  Goolsbee (Dec 11): https://www.chicagofed.org/publications/speeches/2026/dec-11-chicago-economic-outlook-symposium
+
+December 9 FOMC decision (web search, unverified against official sources):
+  Fed statement:     https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+  Press conference:  https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm
+  (Both URLs need to be fetched and saved — not yet in system)
+════════════════════════════════════════════════════════════════
